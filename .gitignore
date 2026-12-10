@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Environment secrets (NEVER commit - contains passwords/keys)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node dependencies
+node_modules/
+
+# Vite build output
+dist/
+.vite/
+
+# Uploads and ML models (added later)
+uploads/
+models/
+
+# IDE
+.vscode/
+.idea/
