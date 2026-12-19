@@ -20,7 +20,7 @@ dist/
 
 # Uploads and ML models (added later)
 uploads/
-models/
+/models/
 
 # IDE
 .vscode/
