@@ -1,4 +1,4 @@
-from app.schemas.token import Token
-from app.schemas.user import UserRegister, UserLogin, UserOut
+from app.schemas.auth import Token, UserLogin, UserRegister
+from app.schemas.user import UserOut
 
-__all__ = ["Token", "UserRegister", "UserLogin", "UserOut"]
+__all__ = ["Token", "UserLogin", "UserRegister", "UserOut"]
