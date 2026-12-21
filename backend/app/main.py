@@ -3,11 +3,14 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.core.config import settings
 from app.db.session import get_db, Base, engine
+from app.routers import auth
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 from fastapi import Depends
 
 app = FastAPI(title="CivicPulse Lite API")
+
+app.include_router(auth.router)
 
 app.add_middleware(
     CORSMiddleware,
