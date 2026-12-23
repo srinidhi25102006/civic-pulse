@@ -1,4 +1,11 @@
+from app.schemas.admin import AssignmentUpdate, LeadCreate, UserOut
 from app.schemas.auth import Token, UserLogin, UserRegister
-from app.schemas.user import UserOut
 
-__all__ = ["Token", "UserLogin", "UserRegister", "UserOut"]
+__all__ = [
+    "Token",
+    "UserLogin",
+    "UserRegister",
+    "UserOut",
+    "LeadCreate",
+    "AssignmentUpdate",
+]
